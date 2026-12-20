@@ -20,6 +20,7 @@ Information Science student specializing in Blue Team & Security Operations. Foc
 <img src="https://img.shields.io/badge/LetsDefend.io-darkblue?style=for-the-badge&logoSize=medium" />
 <img src="https://img.shields.io/badge/Deloitte-Darkgreen?style=for-the-badge&logo=Forage&logoSize=medium" />
 <img src="https://img.shields.io/badge/Mastercard-darkred?style=for-the-badge&logo=Forage&logoSize=medium" />
+<img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=Internshala&logoSize=medium" />
 </div>
 
 ## Featured projects
